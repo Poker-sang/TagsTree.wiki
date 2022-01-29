@@ -1,1 +1,1 @@
-<h1>TagsTree</h1>
+<b>TagsTree</b>
